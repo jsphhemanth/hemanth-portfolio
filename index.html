@@ -15,7 +15,7 @@
         :root {
             --primary: #0f0f0f;
             --secondary: #1a1a1a;
-            --accent: #0066cc;
+            --accent: #2190ff;
             --accent-light: #e8f0ff;
             --light: #f5f5f5;
             --muted: #888;
@@ -179,15 +179,28 @@
 
         section {
             margin-bottom: 80px;
-            animation: fadeInUp 0.8s ease-out forwards;
-            opacity: 0;
+            scroll-margin-top: 60px;
         }
 
-        section:nth-child(1) { animation-delay: 0.1s; }
-        section:nth-child(2) { animation-delay: 0.2s; }
-        section:nth-child(3) { animation-delay: 0.3s; }
-        section:nth-child(4) { animation-delay: 0.4s; }
-        section:nth-child(5) { animation-delay: 0.5s; }
+        /* Nav is 60px, and 109px once the links wrap. */
+        @media (max-width: 463px) {
+            section {
+                scroll-margin-top: 109px;
+            }
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            section {
+                animation: fadeInUp 0.8s ease-out forwards;
+                opacity: 0;
+            }
+
+            section:nth-child(1) { animation-delay: 0.1s; }
+            section:nth-child(2) { animation-delay: 0.2s; }
+            section:nth-child(3) { animation-delay: 0.3s; }
+            section:nth-child(4) { animation-delay: 0.4s; }
+            section:nth-child(5) { animation-delay: 0.5s; }
+        }
 
         @keyframes fadeInUp {
             from {
@@ -302,8 +315,9 @@
             box-shadow: 0 10px 30px rgba(0, 102, 204, 0.1);
         }
 
-        .skill-card h4 {
+        .skill-card h3 {
             color: var(--accent);
+            margin-top: 0;
             margin-bottom: 10px;
             font-family: 'Playfair Display', serif;
             font-size: 1.1rem;
@@ -580,35 +594,35 @@
             <h2>Core Competencies</h2>
             <div class="skills-grid">
                 <div class="skill-card">
-                    <h4>Project Management</h4>
+                    <h3>Project Management</h3>
                     <p>End-to-end coordination of complex initiatives with tight timelines and high stakes</p>
                 </div>
                 <div class="skill-card">
-                    <h4>Financial Analysis</h4>
+                    <h3>Financial Analysis</h3>
                     <p>Device margin, freight cost analysis, and profit optimization in SAP</p>
                 </div>
                 <div class="skill-card">
-                    <h4>Stakeholder Management</h4>
+                    <h3>Stakeholder Management</h3>
                     <p>Cross-functional coordination across clinical, operations, and logistics teams</p>
                 </div>
                 <div class="skill-card">
-                    <h4>Technical Reporting</h4>
+                    <h3>Technical Reporting</h3>
                     <p>Data-driven insights and transparent communication of complex metrics</p>
                 </div>
                 <div class="skill-card">
-                    <h4>Supply Chain Optimization</h4>
+                    <h3>Supply Chain Optimization</h3>
                     <p>Inventory forecasting, 3PL coordination, and delivery time reduction</p>
                 </div>
                 <div class="skill-card">
-                    <h4>Leadership & Ownership</h4>
+                    <h3>Leadership & Ownership</h3>
                     <p>Proactive decision-making and full accountability in high-pressure environments</p>
                 </div>
                 <div class="skill-card">
-                    <h4>MS Office Suite</h4>
+                    <h3>MS Office Suite</h3>
                     <p>Excel, PowerPoint, Word for reporting and analysis</p>
                 </div>
                 <div class="skill-card">
-                    <h4>SAP MP1</h4>
+                    <h3>SAP MP1</h3>
                     <p>Systems planning and inventory data management</p>
                 </div>
             </div>
