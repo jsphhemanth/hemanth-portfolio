@@ -1,0 +1,6 @@
+# ai.txt: reservation of rights under EU DSM Directive 2019/790, Article 4
+# Site: https://jsphhemanth.github.io/hemanth-portfolio/
+
+User-Agent: *
+Disallow-Training: /
+Disallow-Scraping: /
