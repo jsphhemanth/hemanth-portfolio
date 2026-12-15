@@ -2,17 +2,48 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><circle cx=%2216%22 cy=%2216%22 r=%2213%22 fill=%22none%22 stroke=%22%238fd3ff%22 stroke-width=%222%22/><path d=%22M6 20 Q16 6 26 12%22 fill=%22none%22 stroke=%22%23f2b35c%22 stroke-width=%222%22/></svg>">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noai, noimageai">
     <meta name="googlebot" content="noai">
     <meta name="tdm-reservation" content="1">
     <meta name="copyright" content="© 2026 Hemanth Prathigadapa. All rights reserved. No AI training.">
-    <title>Hemanth Prathigadapa - From the Known to the Unknown</title>
+    <title>Hemanth Prathigadapa | Medical Equipment Logistics and Supply Chain, Sydney</title>
     <meta name="description" content="Hemanth Prathigadapa, mechanical engineer in medical equipment logistics, supply chain, inventory and warehouse operations across Australia and New Zealand.">
     <link rel="canonical" href="https://jsphhemanth.github.io/hemanth-portfolio/">
     <link rel="tdm-reservation" type="application/tdmrep+json" href=".well-known/tdmrep.json">
-    <meta property="og:title" content="Hemanth Prathigadapa - From the Known to the Unknown">
+    <meta property="og:title" content="Hemanth Prathigadapa | Medical Equipment Logistics and Supply Chain, Sydney">
+    <meta property="og:site_name" content="Hemanth Prathigadapa">
+    <meta property="og:image" content="https://jsphhemanth.github.io/hemanth-portfolio/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Hemanth Prathigadapa beside a globe with a route from Hyderabad to Sydney">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hemanth Prathigadapa | Medical Equipment Logistics and Supply Chain, Sydney">
+    <meta name="twitter:description" content="Hemanth Prathigadapa, mechanical engineer in medical equipment logistics, supply chain, inventory and warehouse operations across Australia and New Zealand.">
+    <meta name="twitter:image" content="https://jsphhemanth.github.io/hemanth-portfolio/og-image.png">
+    <meta name="twitter:image:alt" content="Hemanth Prathigadapa beside a globe with a route from Hyderabad to Sydney">
+    <meta name="author" content="Hemanth Prathigadapa">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Hemanth Prathigadapa",
+      "jobTitle": "Demo Medical Equipment Coordinator",
+      "url": "https://jsphhemanth.github.io/hemanth-portfolio/",
+      "image": "https://jsphhemanth.github.io/hemanth-portfolio/images/hemanth-prathigadapa-headshot.png",
+      "email": "mailto:jsphhemanth@gmail.com",
+      "alumniOf": [
+        {"@type": "CollegeOrUniversity", "name": "Macquarie University"},
+        {"@type": "CollegeOrUniversity", "name": "KL University"}
+      ],
+      "knowsAbout": ["logistics", "supply chain", "inventory", "warehouse", "procurement", "medical equipment", "SAP S/4HANA"],
+      "address": {"@type": "PostalAddress", "addressLocality": "Sydney", "addressRegion": "NSW", "addressCountry": "AU"},
+      "sameAs": ["https://www.linkedin.com/in/hemanth-prathigadapa/"]
+    }
+    </script>
     <meta property="og:description" content="Hemanth Prathigadapa, mechanical engineer in medical equipment logistics, supply chain, inventory and warehouse operations across Australia and New Zealand.">
     <meta property="og:url" content="https://jsphhemanth.github.io/hemanth-portfolio/">
     <meta property="og:type" content="website">
@@ -121,6 +152,28 @@
             html { scroll-behavior: auto; }
             * { animation: none !important; transition: none !important; }
         }
+        .about-grid { display: grid; grid-template-columns: 1fr 190px; gap: 28px; align-items: start; }
+        .portrait { margin: 0; }
+        .portrait img { display: block; width: 100%; height: auto; border-radius: 2px; border: 1px solid var(--line); background: #fff; }
+        .portrait figcaption { margin-top: 8px; font-size: 0.82rem; color: var(--muted); font-style: italic; line-height: 1.5; }
+        .voice { margin-top: 14px; font-style: italic; color: var(--paper); }
+        .decode { display: inline-block; transition: filter 0.4s ease; }
+        .decode.locked { filter: blur(7px); opacity: 0.75; }
+        .decode.typing { font-variant-numeric: tabular-nums; }
+        .case-tag { display: block; font-family: 'Lora', Georgia, serif; font-size: 0.68rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+        .star-egg { position: absolute; right: 12vw; top: 22%; width: 44px; height: 44px; border: 0; background: none; cursor: pointer; padding: 0; z-index: 2; }
+        .star-egg span { display: block; width: 9px; height: 9px; margin: auto; border-radius: 50%; background: #fff4dc; box-shadow: 0 0 10px 3px rgba(242, 179, 92, 0.55); }
+        .star-egg:hover span, .star-egg:focus-visible span { box-shadow: 0 0 18px 6px rgba(242, 179, 92, 0.85); }
+        .star-hint { margin-top: 26px; font-size: 0.82rem; color: var(--muted); font-style: italic; }
+        .egg-reveal { margin: 18px auto 0; max-width: 520px; padding: 12px 18px; border-left: 2px solid var(--amber); text-align: left; color: var(--paper); background: rgba(10, 14, 22, 0.7); }
+        .egg-reveal[hidden] { display: none; }
+        .hook { margin-bottom: 8px; }
+        .hook h2 { font-style: italic; }
+        @media (max-width: 760px) {
+            .about-grid { grid-template-columns: 1fr; }
+            .portrait { max-width: 180px; }
+            .star-egg { right: 3vw; top: auto; bottom: 6%; }
+        }
         @media print { #scene, #wm { display: none; } body { background: #fff; color: #000; } }
     </style>
 </head>
@@ -162,12 +215,19 @@
             <section id="about" class="stop">
                 <p class="stop-label">Stop 1 · The route so far</p>
                 <h2>About</h2>
-                <div class="panel">
+                <div class="panel about-grid">
+                  <div>
                     <p>I'm a mechanical engineer by degree. For 18 months at Philips Healthcare ANZ I was the single point of contact for medical equipment across Australia and New Zealand: hospital deliveries through 3PL providers, a demonstration and loan fleet going out and coming back, exports by air and sea with freight forwarders, including dangerous goods, and quarterly cycle counts and stocktakes reconciled against SAP.</p>
                     <div class="about-highlight">
                         <strong>30 minutes, not a day:</strong> When a children's ICU at Westmead needed equipment urgently, I got it there in 30 minutes, when the standard process said a full day.
                     </div>
                     <p>I cleared 100+ serial number discrepancies to zero, held 100% Good Documentation Practice across every audit, and built the aging analysis that released EUR 8M+ of working capital, EUR 2M of it in my first month. Before that I worked at Amazon twice: at 2 Sydney delivery stations, and in high-volume customer support in India.</p>
+                    <p class="voice">I learn fastest when nobody hands me a manual. At Philips I had 1 week of training and a skeleton handover, and ran the role solo from there.</p>
+                  </div>
+                  <figure class="portrait">
+                    <img src="images/hemanth-prathigadapa-headshot.png" width="325" height="342" alt="Hemanth Prathigadapa, medical equipment logistics and supply chain, Sydney" loading="lazy">
+                    <figcaption>Hemanth Prathigadapa, Sydney.</figcaption>
+                  </figure>
                 </div>
             </section>
 
@@ -229,17 +289,18 @@
             </section>
 
             <section id="achievements" class="stop">
-                <p class="stop-label">Stop 4 · What the route delivered</p>
+                <p class="stop-label">Stop 4 · Case files</p>
                 <h2>Key Achievements</h2>
+                <p style="color: var(--muted); margin-bottom: 8px;">A few of my results are filed below. Scroll and they open.</p>
                 <div class="project-item">
-                    <div class="impact"><div class="impact-number">30 minutes</div><div class="impact-text">To equip a children's ICU, when the standard process said a full day</div></div>
+                    <div class="impact"><span class="case-tag">Case 01</span><div class="impact-number"><span class="decode" data-decode="30 minutes">30 minutes</span></div><div class="impact-text">To equip a children's ICU, when the standard process said a full day</div></div>
                     <h3>Children's ICU at Westmead Equipped in 30 Minutes</h3>
                     <p class="meta">Philips Healthcare ANZ</p>
                     <p>Coordinated hospital deliveries of medical systems through 3PL providers across Australia and New Zealand, and got life-critical equipment into a children's ICU at Westmead in 30 minutes when the standard process said a full day.</p>
                     <div class="project-tags"><span class="tag">Medical Equipment</span><span class="tag">Logistics</span><span class="tag">3PL</span></div>
                 </div>
                 <div class="project-item">
-                    <div class="impact"><div class="impact-number">EUR 8M+</div><div class="impact-text">Working capital released, EUR 2M of it in the first month</div></div>
+                    <div class="impact"><span class="case-tag">Case 02</span><div class="impact-number"><span class="decode" data-decode="EUR 8M+">EUR 8M+</span></div><div class="impact-text">Working capital released, EUR 2M of it in the first month</div></div>
                     <h3>EUR 8M+ Working Capital Released</h3>
                     <p class="meta">Philips Healthcare ANZ</p>
                     <p>Built the aging analysis that released EUR 8M+ of working capital, a 40%+ inventory reduction, with EUR 2M of it in the first month. The aging review sent idle systems back out to hospitals instead of new orders.</p>
@@ -247,7 +308,7 @@
                 </div>
                 <div class="project-item">
                     <div class="impact"><div class="impact-number">100%</div><div class="impact-text">Good Documentation Practice across every audit</div></div>
-                    <h3>100+ Serial Number Discrepancies Cleared to Zero</h3>
+                    <span class="case-tag">Case 03</span><h3><span class="decode" data-decode="100+ Serial Number Discrepancies Cleared to Zero">100+ Serial Number Discrepancies Cleared to Zero</span></h3>
                     <p class="meta">Philips Healthcare ANZ</p>
                     <p>Cleared 100+ serial number discrepancies to zero by fixing the process behind each one, through SAP checks, quarterly cycle counts and stocktakes, and held 100% Good Documentation Practice across every audit.</p>
                     <div class="project-tags"><span class="tag">Inventory Accuracy</span><span class="tag">Warehouse</span><span class="tag">Compliance</span></div>
@@ -270,24 +331,29 @@
         </div>
 
         <section id="unknown" class="unknown">
+            <button type="button" class="star-egg" id="starEgg" aria-label="A star. Something is hidden in the stars." aria-expanded="false" aria-controls="eggReveal"><span></span></button>
             <div class="inner">
                 <p class="eyebrow">The unknown</p>
                 <h2>Medical equipment, where decisions affect patients' lives.</h2>
-                <p>I took over the Philips seat from someone who had held it for 6 years, with 1 week of training and a skeleton handover. I ran it solo from there.</p>
-                <ul class="unknown-results"><li><b>300+</b> medical systems across Australia and New Zealand</li><li><b>30 minutes</b> to equip a children's ICU at Westmead</li><li><b>EUR 8M+</b> of working capital released</li><li><b>100+</b> serial number discrepancies cleared to zero</li></ul>
+                <p>I took over the Philips seat from someone who had held it for 6 years, with <span class="decode" data-decode="1 week">1 week</span> of training and a skeleton handover. I ran it solo from there.</p>
+                <ul class="unknown-results"><li><b><span class="decode" data-decode="300+">300+</span></b> medical systems across Australia and New Zealand</li><li><b>30 minutes</b> to equip a children's ICU at Westmead</li><li><b>EUR 8M+</b> of working capital released</li><li><b>100+</b> serial number discrepancies cleared to zero</li></ul>
                 <p>The next hard logistics problem is the next unknown.</p>
+                <p class="star-hint">Something is hidden in the stars.</p>
+                <p class="egg-reveal" id="eggReveal" hidden>Up to 14 serial numbers per system. I tracked every one, and held 100% Good Documentation Practice across every audit.</p>
             </div>
         </section>
 
         <div class="journey">
             <section id="contact" class="stop">
                 <p class="stop-label">Next stop</p>
-                <h2>Get In Touch</h2>
-                <p>For medical equipment logistics, supply chain or warehouse roles, email or call me, or message me on LinkedIn.</p>
+                <div class="hook">
+                <h2>The next unknown is yours. What problem should I solve first?</h2>
+                </div>
+                <p>If it is in medical equipment logistics, supply chain or warehouse work, I would like to hear about it. I'm Hemanth Prathigadapa, and you can email or call me, or message me on LinkedIn.</p>
                 <div class="contact-links">
                     <a href="mailto:jsphhemanth@gmail.com" class="contact-link">Email</a>
                     <a href="https://www.linkedin.com/in/hemanth-prathigadapa/" class="contact-link">LinkedIn</a>
-                    <a href="tel:0478919043" class="contact-link">Phone</a>
+                    <a href="tel:0478919043" class="contact-link">Call</a>
                 </div>
             </section>
         </div>
